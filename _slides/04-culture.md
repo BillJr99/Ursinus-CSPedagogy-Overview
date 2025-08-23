@@ -2,7 +2,7 @@
 transition: zoom
 
 info:
-  website: "http://www.billmongan.com/Ursinus-CSPedagogy"
+  website: "http://www.billmongan.com/Ursinus-CS352"
 ---
 
 ## Class Logistics and Culture

@@ -1,6 +1,6 @@
 ---
 info:
-  coursenum: "CS471"
+  coursenum: "CS352"
   title: "CS Pedagogy"
   instructor: "Bill Mongan"
 ---

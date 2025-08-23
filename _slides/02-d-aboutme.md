@@ -4,7 +4,7 @@ transition: zoom
 
 ## About Me
 
-- We love animals and have two cats
+- We love animals
 - ... plus some occasional visitors!
 
 <div class="paragraph">
